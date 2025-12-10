@@ -30,7 +30,7 @@ const HeroSection = () => {
           onClick={() => {
             router.push('/product');
           }}
-          className={`bg-white-25 md:mt-[40px] mt-[20px] text-white-80 p-[10px] md:text-16px text-14px border-[1px] border-light-border text-white-80 ${roboto.className} uppercase`}
+          className={`bg-white-25 md:mt-[40px] mt-[20px] text-white-80 p-[10px] md:text-16px text-14px border-[1px] border-light-border ${roboto.className} uppercase`}
         >
           About Us
         </button>
